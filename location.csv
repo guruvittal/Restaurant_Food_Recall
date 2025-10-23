@@ -1,0 +1,11 @@
+locationKey,locationType,locationCity,locationState,dunsNumber
+SUP-PurdueFarms-IN,Supplier,Indianapolis,IN,2921
+SUP-MissionAvocado-CA,Supplier,Oxnard,CA,2933
+SUP-HeinzCo-PA,Supplier,Pittsburgh,PA,2939
+SUP-CalOrganics-CA,Supplier,Lamont,CA,2848
+SUP-Sargento-WI,Supplier,Plymouth,WI,4848
+FDF-Restaurant-Chicago-IL,FreshDoughFacility,Chicago,IL,2928
+CK-Restaurant-StLouis-MO,CommissaryKitchen,St. Louis,MO,4859
+DC-Sysco-Columbus-OH,DistributionCenter,Columbus,OH,5839
+RET-Restaurant-Dublin-OH,RetailCafe,Dublin,OH,3849
+RET-Restaurant-Westerville-OH,RetailCafe,Westerville,OH,4839

@@ -1,0 +1,14 @@
+itemKey,itemName,itemCategory,shelfLifeDays
+ChickenBreast,Chicken Breast,Raw Material,5
+Avocado,Avocado,Raw Material,7
+VineRipenedTomatoes,Vine-Ripened Tomatoes,Raw Material,10
+GoudaCheeseSlices,Sliced Gouda Cheese,Raw Material,30
+Mayonnaise,Mayonnaise,Raw Material,180
+ChipotlePeppersInAdobo,Chipotle Peppers in Adobo,Raw Material,365
+Garlic,Garlic,Raw Material,90
+LimeJuice,Lime Juice,Raw Material,60
+BlackPepperFocaccia,Black Pepper Focaccia,Intermediate Good,2
+CookedSmokedPulledChicken,Cooked Smoked Pulled Chicken,Intermediate Good,7
+ChipotleAioli,Chipotle Aioli,Intermediate Good,14
+CreamyTomatoSoup,Creamy Tomato Soup,Intermediate Good,7
+ChipotleChickenAvocadoMelt,Chipotle Chicken Avocado Melt,Finished Product,1
